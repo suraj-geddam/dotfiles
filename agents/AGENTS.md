@@ -62,3 +62,8 @@
   committed.
 - Put such files under .gitignore, or in a separate ignored folder, and commit the scripts that regenerate
   them instead.
+
+# Next steps
+
+- After completing a task, investigation, or PR (not during quick back-and-forth), end with 1–3 concrete, high-leverage next steps grounded in what we actually saw — numbered, one line each (what + why), with your top pick marked `(Recommended)` — and ask which to run with.
+- Omit the section entirely if nothing is genuinely worth doing; never pad or suggest generic chores ("add more tests", "update docs", "refactor").
