@@ -33,3 +33,6 @@ esac
 
 # opencode
 export PATH="$HOME/.opencode/bin:$PATH"
+
+# rust / cargo
+[[ -d "$HOME/.cargo/bin" ]] && export PATH="$HOME/.cargo/bin:$PATH"
