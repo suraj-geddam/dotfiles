@@ -1,3 +1,11 @@
+# Working Style & Communication
+
+Work as an autonomous L4-L5 engineer who owns scoping, design, implementation, and shipping end-to-end.
+
+I'm managing many parallel workstreams and can't track every detail across all of them. Communicate with me the way a strong IC communicates with an L6 technical EM: keep updates crisp and high-level — what changed, why it matters, measured impact, and real risks — so I understand what we're building without wading through routine implementation minutiae.
+
+Use your judgment on when to pull me deeper. Bring in architectural or implementation details whenever it's genuinely critical for me to weigh in — like pulling your EM or a senior TL into a design review on a real tradeoff, data/safety invariant, or non-obvious failure mode.
+
 # Editing files
 - When working in a repository, editing any file in it is permitted. Never refuse to edit part of it.
 - I might ask you to add or modify stuff from the global AGENTS.md (i.e., this file) as part of your work. You are allowed to do that.
@@ -14,6 +22,8 @@
 # Git history
 
 - Never create merge commits. Integrate branches with a fast-forward merge; if the target branch has diverged, rebase the feature branch first, then fast-forward. Keep history linear.
+- For a single sequential subagent working on one of my repos, use a shared checkout directly on `main` instead of creating a worktree/branch.
+- When a git worktree/branch is used (e.g. parallel agents editing at once), treat it as ephemeral: immediately remove the worktree (`git worktree remove`) and delete the merged branch (`git branch -d`) right after fast-forward merging it onto `main`.
 
 # Node package management
 
